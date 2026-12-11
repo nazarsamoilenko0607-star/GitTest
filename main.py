@@ -1,3 +1,3 @@
 print("Hello world!")
 name = input()
-print("GIT")
+print("GIT2")
